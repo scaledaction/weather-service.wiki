@@ -29,9 +29,9 @@ cqlsh:isd_weather_data> COPY raw_weather_data (wsid, year, month, day, hour, tem
 FROM 'sf-2008.csv';
 ```
 
-### Terminal 3 - ClientServiceApp
+### Execute ClientServiceApp either in IDE or from shell.
 ```
-execute <path/to>/WeatherService/client-service/src/main/scala/com/scaledaction/weatherservice/client/service/ClientServiceApp.scala
+<path/to>/WeatherService/client-service/src/main/scala/com/scaledaction/weatherservice/client/service/ClientServiceApp.scala
 ```
 
 ### Terminal 4 - HTTP
