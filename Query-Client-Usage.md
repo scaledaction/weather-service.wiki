@@ -1,6 +1,6 @@
 ### Terminal 1 - Cassandra
 ```
-export CASSANDRA_HOME=./apache-cassandra-{version}
+export CASSANDRA_HOME=<path/to>/apache-cassandra-{version}
 
 $CASSANDRA_HOME/bin/cassandra -f
 ```
