@@ -1,22 +1,22 @@
 ### Terminal 1 - Cassandra
 ```
-$ export CASSANDRA_HOME=~/data/apache-cassandra-2.1.7
+export CASSANDRA_HOME=./apache-cassandra-{version}
 
-$ $CASSANDRA_HOME/bin/cassandra -f
+$CASSANDRA_HOME/bin/cassandra -f
 ```
 
 ### Terminal 2 - CQLSH
-```
-$ export CASSANDRA_HOME=~/data/apache-cassandra-2.1.7
-$ export WEATHERSERVICE_HOME=~/data/github/scaledaction/WeatherService
+``
+export CASSANDRA_HOME=./apache-cassandra-{version}
+export WEATHERSERVICE_HOME=<path/to>/WeatherService
 
-$ cd $WEATHERSERVICE_HOME
+cd $WEATHERSERVICE_HOME/data
 
-$ $CASSANDRA_HOME/bin/cqlsh
+$CASSANDRA_HOME/bin/cqlsh
 
-cqlsh> source 'create-timeseries.cql';
+cqlsh> source 'cql_scripts/create-timeseries.cql';
 
-cqlsh> source 'load-timeseries.cql';
+cqlsh> source 'cql_scripts/load-timeseries.cql';
 
 cqlsh> USE isd_weather_data;
 
@@ -31,10 +31,10 @@ FROM 'load/sf-2008.csv';
 
 ### Terminal 3 - ClientServiceApp
 ```
-execute github/scaledaction/WeatherService/client-service/src/main/scala/com/scaledaction/weatherservice/client/service/ClientServiceApp.scala
+execute <path/to>/WeatherService/client-service/src/main/scala/com/scaledaction/weatherservice/client/service/ClientServiceApp.scala
 ```
 
 ### Terminal 4 - HTTP
 ```
-$ http GET http://127.0.0.1:8080/weather/dailytemperature wsid="724940:23234" year:=2008 month:=10 day:=1
+http GET http://127.0.0.1:8080/weather/dailytemperature wsid="724940:23234" year:=2008 month:=10 day:=1
 ```
