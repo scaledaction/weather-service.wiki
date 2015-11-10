@@ -23,10 +23,10 @@ cqlsh> USE isd_weather_data;
 cqlsh:isd_weather_data> COPY weather_station (id, name, country_code, state_code, call_sign, lat, long, elevation) FROM 'weather_stations.csv';
 
 cqlsh:isd_weather_data> COPY raw_weather_data (wsid, year, month, day, hour, temperature, dewpoint, pressure, wind_direction, wind_speed, sky_condition, one_hour_precip, six_hour_precip)
-FROM 'load/ny-2008.csv';
+FROM 'ny-2008.csv';
 
 cqlsh:isd_weather_data> COPY raw_weather_data (wsid, year, month, day, hour, temperature, dewpoint, pressure, wind_direction, wind_speed, sky_condition, one_hour_precip, six_hour_precip)
-FROM 'load/sf-2008.csv';
+FROM 'sf-2008.csv';
 ```
 
 ### Terminal 3 - ClientServiceApp
