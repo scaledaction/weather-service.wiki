@@ -6,7 +6,7 @@ $CASSANDRA_HOME/bin/cassandra -f
 ```
 
 ### Terminal 2 - CQLSH
-``
+```
 export CASSANDRA_HOME=./apache-cassandra-{version}
 export WEATHERSERVICE_HOME=<path/to>/WeatherService
 
