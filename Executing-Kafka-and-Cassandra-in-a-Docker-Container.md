@@ -1,6 +1,6 @@
-### Kafka 
+### Kafka (IN PROGRESS, NOT CURRENTLY WORKING)
 ```
-# Start Kafka in container
+# Start Kafka
 docker run -p 2181:2181 -p 9092:9092 --env ADVERTISED_HOST=`docker-machine ip \`docker-machine active\`` --env ADVERTISED_PORT=9092 spotify/kafka
 
 # In another terminal, display container ID, connect to container and create topic
@@ -10,7 +10,7 @@ $KAFKA_HOME/bin/kafka-topics.sh --create --topic killrweather.raw --zookeeper lo
 exit
 ```
 
-### Cassandra
+### Cassandra (IN PROGRESS, NOT CURRENTLY WORKING)
 ```
 //TODO - Determine proper docker command incantation
 ```
