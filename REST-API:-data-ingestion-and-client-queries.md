@@ -1,8 +1,10 @@
 ###To ingest data via REST Json
-1. Start Cassandra and run the cql set up scripts
-1. Start the weatherservice-ingest-backend
-1. Start the weatherservice-ingest-api
-1. Start the weatherservice-ingest-client
+1. Start Cassandra (shell) 
+1. Start cqlsh (shell) and run set-up scripts
+1. Start weatherservice-core EmbeddedKafkaApp
+1. Start the weatherservice-ingest-backend DataIngestBackendApp
+1. Start the weatherservice-ingest-api DataIngestApiApp
+1. Start the weatherservice-ingest-client DataIngestClientApp
 The weatherservice-ingest-client will automatically load all data files located in data/load directory and send each data record as an individual Json REST request.
 
 ###Example client REST Json client queries 
