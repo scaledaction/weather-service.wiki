@@ -7,8 +7,11 @@
 1. Start the weatherservice-ingest-client DataIngestClientApp
 The weatherservice-ingest-client will automatically load all data files located in data/load directory and send each data record as an individual Json REST request.
 
-###Example client REST Json client queries 
-(using httpie)
+###To run example client REST Json client queries 
+
+Start weatherservice-client-service ClientServiceApp
+
+Using httpie (shell)
 
 Total cummulative precipitation for year
 
