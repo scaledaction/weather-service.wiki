@@ -5,6 +5,7 @@
 1. Start the weatherservice-ingest-backend DataIngestBackendApp
 1. Start the weatherservice-ingest-api DataIngestApiApp
 1. Start the weatherservice-ingest-client DataIngestClientApp
+
 The weatherservice-ingest-client will automatically load all data files located in data/load directory and send each data record as an individual Json REST request.
 
 ###To run example client REST Json client queries 
